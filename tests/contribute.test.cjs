@@ -11,7 +11,7 @@ test('video invitation and email draft agree on permission and address', () => {
   assert.match(permission, /train and evaluate/);
   assert.equal(draft.pathname, 'submit@starpeople.ai');
   assert.ok(draft.searchParams.get('body').startsWith(permission));
-  assert.match(join, /one MP4 or MOV, up to 10 MB and 60 seconds/);
+  assert.match(join, /one MP4 or MOV, up to 24 MB and 60 seconds/);
   assert.match(page('privacy'), /id="video-submissions"/);
 });
 
