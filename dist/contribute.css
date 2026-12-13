@@ -1,0 +1,61 @@
+.contribute {
+  max-width: 1380px;
+  margin: auto;
+  padding: 50px 5% 84px;
+}
+.video-invite, .video-review, .station-option {
+  display: grid;
+  grid-template-columns: 1fr 1.13fr;
+  align-items: start;
+  gap: 7%;
+}
+.video-invite .setup-intro { margin: 16px 0 0; }
+.video-invite .setup-intro h1 { text-wrap: balance; }
+.video-invite .setup-intro p + p, .video-review p, .station-option p {
+  font-size: 19px;
+  color: #50535b;
+}
+.video-invite figure { margin: 32px 0 0; }
+.sample-frames { display: flex; gap: 3%; }
+.sample-frames img {
+  width: 29%;
+  max-width: 128px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0;
+}
+.video-invite figcaption { margin-top: 10px; font-size: 15px; color: #50535b; }
+.video-rules {
+  background: #eeeee5;
+  border: 1px solid #d8d9d0;
+  border-radius: 16px;
+  padding: clamp(24px, 3vw, 44px);
+}
+.contribute h2 { font-size: clamp(28px, 2.8vw, 38px); text-wrap: balance; }
+.video-rules p, .station-option p { margin-top: 18px; }
+.video-rules .recipient { margin-top: 6px; color: var(--purple); font-size: 21px; overflow-wrap: anywhere; user-select: all; }
+.video-rules strong { font-weight: bold; }
+.video-rules blockquote {
+  margin: 10px 0 24px;
+  padding: 0 0 0 16px;
+  border-left: 3px solid var(--purple);
+  font: inherit;
+  color: var(--purple);
+}
+.video-rules .draft-note { margin-top: 12px; font-size: 16px; overflow-wrap: anywhere; }
+.video-review, .station-option { margin-top: 60px; padding-top: 48px; border-top: 1px solid #d8d9d0; }
+.video-review a { text-decoration: underline; text-underline-offset: 3px; }
+.station-option { grid-template-columns: 2fr 1fr; align-items: center; }
+.station-option .text-link { justify-self: end; }
+@media (max-width: 880px) {
+  .contribute { padding: 24px 6% 56px; max-width: 720px; }
+  .video-invite, .video-review, .station-option { grid-template-columns: 1fr; gap: 20px; }
+  .video-invite .setup-intro { margin: 0; }
+  .video-invite .setup-intro p, .video-review p, .station-option p { margin-top: 14px; font-size: 18px; }
+  .video-invite figure { display: none; }
+  .video-rules { padding: 22px; font-size: 17px; }
+  .video-rules p { margin-top: 14px; }
+  .video-review, .station-option { margin-top: 36px; padding-top: 32px; }
+  .video-review p { margin: 0; }
+  .station-option .text-link { justify-self: start; }
+}

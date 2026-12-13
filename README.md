@@ -12,12 +12,13 @@ The site is static and has no build step:
 python3 -m http.server 8787 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:8787/. The setup guide is `/join.html`; image and asset attribution is in `/credits.html`.
+Open http://127.0.0.1:8787/. Video contributions start at `/join.html`. The optional equipment guide is `/station-setup.html`; image and asset attribution is in `/credits.html`.
 
 ## Files
 
 - `dist/index.html`: homepage
-- `dist/join.html` and `dist/setup.js`: hardware and Codex setup guide
+- `dist/join.html` and `dist/contribute.css` — submission rules and a prefilled email draft. The visitor attaches the video in their mail app. Keep the permission statement and attachment limits in sync with intake screening. No attachments pass through Pages.
+- `dist/station-setup.html` and `dist/setup.js`: hardware and Codex setup guide
 - `dist/style.css` and `dist/app.js`: site styles and behavior
 - `dist/assets/`: detection examples, video previews, imagery, and branding
 - `dist/vendor/`: local design-system styles and fonts
